@@ -1,5 +1,6 @@
 # Kicking and Screaming (1995)
 ## Written and directed by Noah Baumbach
+### Original Transcription provided by Script-o-rama
 
 I think violence
 is always justified some of the time.
